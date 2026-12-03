@@ -1,0 +1,58 @@
+{
+  "purpose": "Synthetic teaching demonstration; not clinical data or a validated cognitive scale.",
+  "seed": 4840,
+  "numpy_version": "2.2.2",
+  "random_generator": "default_rng / PCG64, two SeedSequence.spawn streams",
+  "subjects": 200,
+  "months": [
+    6,
+    12,
+    18
+  ],
+  "features": [
+    "baseline_feature_1",
+    "baseline_feature_2",
+    "baseline_feature_3"
+  ],
+  "feature_distribution": "Independent N(0, 1) entries; generic unitless baseline features.",
+  "equation": "Y = X @ W + b + noise",
+  "W_orientation": "Rows: features; columns: months 6, 12, 18.",
+  "true_W": [
+    [
+      2.0,
+      2.2,
+      2.4
+    ],
+    [
+      -1.5,
+      -1.4,
+      -1.3
+    ],
+    [
+      1.0,
+      0.9,
+      0.8
+    ]
+  ],
+  "true_b": [
+    25.0,
+    24.0,
+    23.0
+  ],
+  "noise_distribution": "Independent Gaussian errors across subjects and times, independent of X.",
+  "noise_standard_deviation": 2.0,
+  "split_sizes": {
+    "train": 120,
+    "validation": 40,
+    "test": 40
+  },
+  "split_method": "Random permutation of subject indices using a separate seeded stream.",
+  "preprocessing": "None applied. Estimate any centering/scaling from training subjects only.",
+  "design_notes": [
+    "All parameters and the seed were fixed before fitting or evaluating any model.",
+    "Adjacent coefficient vectors are similar but not identical.",
+    "Intercepts decline over time, but individual observed scores need not decline.",
+    "Scores are continuous and unbounded; they are not rounded or clipped.",
+    "The true parameters document the simulation; do not supply them to the fitted models."
+  ]
+}
