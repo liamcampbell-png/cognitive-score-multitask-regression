@@ -1,4 +1,4 @@
-MATH:4840 — Cognitive-score experiment, step 1
+MATH:4840 — Cognitive-score experiment: data-generation notes
 Hwanhee Byun & Liam Campbell
 
 WHAT IS FINISHED
@@ -6,8 +6,8 @@ WHAT IS FINISHED
 per subject (6, 12, and 18 months). The subject-level split is 120 training,
 40 validation, and 40 test subjects. Seed: 4840.
 
-These files implement the proposed data-generation step. No models have been
-fit yet, so there is no result about which method performs better.
+These notes describe the data-generation step. See README.md for the completed
+model comparison, figures, and instructions for reproducing the full experiment.
 
 FILES
 build_experiment.py: readable Python code that generates and checks the data.
@@ -59,7 +59,7 @@ Each row represents a person. X columns are baseline features 1, 2, 3.
 Y columns are scores at 6, 12, 18 months. Matching subject IDs are stored in
 subject_ids_train, subject_ids_validation, and subject_ids_test.
 
-NEXT STEP
+MODEL-EVALUATION PROTOCOL
 Fit the independent ridge model (gamma = 0) and shared model (gamma > 0)
 using training data. Select penalty settings with validation data. Reserve
 test data for the final comparison. Both models must use the same splits.

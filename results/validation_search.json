@@ -1,0 +1,510 @@
+{
+  "independent": [
+    {
+      "lambda": 0.0,
+      "gamma": 0.0,
+      "iterations": 24,
+      "step_size": 0.8822356228193664,
+      "gradient_norm": 8.262714443963746e-10,
+      "training_objective": 5.91286456818206,
+      "validation_mse": 3.7838842979622833
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 0.0,
+      "iterations": 24,
+      "step_size": 0.8814579691989212,
+      "gradient_norm": 8.089672441903235e-10,
+      "training_objective": 5.925337075876328,
+      "validation_mse": 3.783219295154957
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 0.0,
+      "iterations": 24,
+      "step_size": 0.8745202932634122,
+      "gradient_norm": 6.692216712828423e-10,
+      "training_objective": 6.036466502812844,
+      "validation_mse": 3.7778417586139423
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 0.0,
+      "iterations": 24,
+      "step_size": 0.8594875079138706,
+      "gradient_norm": 4.414096970273673e-10,
+      "training_objective": 6.2764058505339895,
+      "validation_mse": 3.7695571349444696
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 0.0,
+      "iterations": 22,
+      "step_size": 0.8107117447166587,
+      "gradient_norm": 7.515573061877831e-10,
+      "training_objective": 7.047191141319117,
+      "validation_mse": 3.7728360413952955
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 0.0,
+      "iterations": 19,
+      "step_size": 0.6976010687965993,
+      "gradient_norm": 7.87312375474421e-10,
+      "training_objective": 8.79398862486547,
+      "validation_mse": 3.93855536797632
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 0.0,
+      "iterations": 14,
+      "step_size": 0.4687168875796123,
+      "gradient_norm": 8.03301898471734e-10,
+      "training_objective": 12.190120201111663,
+      "validation_mse": 4.8231313373934865
+    }
+  ],
+  "shared": [
+    {
+      "lambda": 0.0,
+      "gamma": 0.01,
+      "iterations": 25,
+      "step_size": 0.8594875079138706,
+      "gradient_norm": 8.376391766471154e-10,
+      "training_objective": 5.914882576997766,
+      "validation_mse": 3.780319502742532
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 0.03,
+      "iterations": 27,
+      "step_size": 0.8173379998756831,
+      "gradient_norm": 8.502547274879237e-10,
+      "training_objective": 5.918575812205409,
+      "validation_mse": 3.7742347371010956
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 0.1,
+      "iterations": 34,
+      "step_size": 0.6976010687965993,
+      "gradient_norm": 8.295970065465917e-10,
+      "training_objective": 5.9288025806308235,
+      "validation_mse": 3.7602669448061437
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 0.3,
+      "iterations": 54,
+      "step_size": 0.4917668293462176,
+      "gradient_norm": 6.849914775872133e-10,
+      "training_objective": 5.945919973842096,
+      "validation_mse": 3.745771252894058
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 1.0,
+      "iterations": 120,
+      "step_size": 0.24192666277901118,
+      "gradient_norm": 9.586034029763247e-10,
+      "training_objective": 5.967575479619571,
+      "validation_mse": 3.741585745039578
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 3.0,
+      "iterations": 310,
+      "step_size": 0.09868274285796727,
+      "gradient_norm": 9.642584699924393e-10,
+      "training_objective": 5.982034510054466,
+      "validation_mse": 3.746655729797474
+    },
+    {
+      "lambda": 0.0,
+      "gamma": 10.0,
+      "iterations": 973,
+      "step_size": 0.032119758862896836,
+      "gradient_norm": 9.9683921023814e-10,
+      "training_objective": 5.989923216515574,
+      "validation_mse": 3.7520036222055353
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 0.01,
+      "iterations": 25,
+      "step_size": 0.858749423511934,
+      "gradient_norm": 8.198406939895469e-10,
+      "training_objective": 5.927350625670742,
+      "validation_mse": 3.7796678507812707
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 0.03,
+      "iterations": 27,
+      "step_size": 0.8166705040393542,
+      "gradient_norm": 8.317041157974121e-10,
+      "training_objective": 5.931036073807596,
+      "validation_mse": 3.7736049633124717
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 0.1,
+      "iterations": 34,
+      "step_size": 0.6971147607943954,
+      "gradient_norm": 8.101584602711521e-10,
+      "training_objective": 5.941243688695677,
+      "validation_mse": 3.7596827560658768
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 0.3,
+      "iterations": 53,
+      "step_size": 0.49152511359955875,
+      "gradient_norm": 9.913615550621529e-10,
+      "training_objective": 5.958336184128689,
+      "validation_mse": 3.745226890590287
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 1.0,
+      "iterations": 120,
+      "step_size": 0.24186814842503015,
+      "gradient_norm": 9.31177587965324e-10,
+      "training_objective": 5.979970957900342,
+      "validation_mse": 3.7410547226237023
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 3.0,
+      "iterations": 310,
+      "step_size": 0.09867300553513501,
+      "gradient_norm": 9.35208488440485e-10,
+      "training_objective": 5.9944221664044575,
+      "validation_mse": 3.746123430489481
+    },
+    {
+      "lambda": 0.001,
+      "gamma": 10.0,
+      "iterations": 972,
+      "step_size": 0.03211872721712364,
+      "gradient_norm": 9.872724280622224e-10,
+      "training_objective": 6.002308880651544,
+      "validation_mse": 3.7514700040818196
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 0.01,
+      "iterations": 25,
+      "step_size": 0.8521632710521472,
+      "gradient_norm": 6.76297841326333e-10,
+      "training_objective": 6.038440586573208,
+      "validation_mse": 3.7744076646792495
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 0.03,
+      "iterations": 27,
+      "step_size": 0.8107117447166587,
+      "gradient_norm": 6.824923672546075e-10,
+      "training_objective": 6.042057058612704,
+      "validation_mse": 3.768537283702837
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 0.1,
+      "iterations": 34,
+      "step_size": 0.6927683096640984,
+      "gradient_norm": 6.549636954328614e-10,
+      "training_objective": 6.052094713823296,
+      "validation_mse": 3.7550171147379103
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 0.3,
+      "iterations": 53,
+      "step_size": 0.4893603176281391,
+      "gradient_norm": 7.845727187350228e-10,
+      "training_objective": 6.0689656037499935,
+      "validation_mse": 3.7409138380748694
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 1.0,
+      "iterations": 119,
+      "step_size": 0.24134279022077232,
+      "gradient_norm": 8.568051705153344e-10,
+      "training_objective": 6.0904152229824176,
+      "validation_mse": 3.7368601038361846
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 3.0,
+      "iterations": 306,
+      "step_size": 0.09858545602590185,
+      "gradient_norm": 9.352953162114846e-10,
+      "training_objective": 6.104796366197209,
+      "validation_mse": 3.7419172879921745
+    },
+    {
+      "lambda": 0.01,
+      "gamma": 10.0,
+      "iterations": 959,
+      "step_size": 0.032109445386466484,
+      "gradient_norm": 9.909717066295406e-10,
+      "training_objective": 6.1126651925663,
+      "validation_mse": 3.7472520162303673
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 0.01,
+      "iterations": 25,
+      "step_size": 0.8378830085457205,
+      "gradient_norm": 4.4325361626341646e-10,
+      "training_objective": 6.278296331609863,
+      "validation_mse": 3.7663667416038313
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 0.03,
+      "iterations": 26,
+      "step_size": 0.7977764106019999,
+      "gradient_norm": 9.914416615731799e-10,
+      "training_objective": 6.281766364109783,
+      "validation_mse": 3.7608973304547777
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 0.1,
+      "iterations": 33,
+      "step_size": 0.6833009251262657,
+      "gradient_norm": 7.808024437225275e-10,
+      "training_objective": 6.291441361934722,
+      "validation_mse": 3.748220102425849
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 0.3,
+      "iterations": 52,
+      "step_size": 0.4846172684200964,
+      "gradient_norm": 7.057880685604879e-10,
+      "training_objective": 6.307835270873318,
+      "validation_mse": 3.7348641282786965
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 1.0,
+      "iterations": 116,
+      "step_size": 0.24018345929614413,
+      "gradient_norm": 8.35245646168189e-10,
+      "training_objective": 6.3288824744535495,
+      "validation_mse": 3.731063440267579
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 3.0,
+      "iterations": 297,
+      "step_size": 0.09839145669335851,
+      "gradient_norm": 9.679626213178076e-10,
+      "training_objective": 6.34311002726357,
+      "validation_mse": 3.736094824570266
+    },
+    {
+      "lambda": 0.03,
+      "gamma": 10.0,
+      "iterations": 932,
+      "step_size": 0.03208883829045444,
+      "gradient_norm": 9.839784862213482e-10,
+      "training_objective": 6.3509393718413865,
+      "validation_mse": 3.7414033833218228
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 0.01,
+      "iterations": 23,
+      "step_size": 0.7914623109861469,
+      "gradient_norm": 6.837747916698804e-10,
+      "training_objective": 7.048827689373604,
+      "validation_mse": 3.770343878149885
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 0.03,
+      "iterations": 25,
+      "step_size": 0.7555814562557592,
+      "gradient_norm": 5.715330686917029e-10,
+      "training_objective": 7.05185013518962,
+      "validation_mse": 3.7660329044959346
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 0.1,
+      "iterations": 31,
+      "step_size": 0.6521098181828856,
+      "gradient_norm": 6.645515500855574e-10,
+      "training_objective": 7.060400611264775,
+      "validation_mse": 3.7558368183147013
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 0.3,
+      "iterations": 48,
+      "step_size": 0.4687168875796123,
+      "gradient_norm": 7.347375375634091e-10,
+      "training_objective": 7.075277796572529,
+      "validation_mse": 3.744749870074348
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 1.0,
+      "iterations": 106,
+      "step_size": 0.23621206316406834,
+      "gradient_norm": 8.849035225298803e-10,
+      "training_objective": 7.095008067531881,
+      "validation_mse": 3.741735458719416
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 3.0,
+      "iterations": 271,
+      "step_size": 0.09771843058220447,
+      "gradient_norm": 9.491472311897875e-10,
+      "training_objective": 7.108719953262216,
+      "validation_mse": 3.7466748691261755
+    },
+    {
+      "lambda": 0.1,
+      "gamma": 10.0,
+      "iterations": 847,
+      "step_size": 0.03201692128378009,
+      "gradient_norm": 9.993367077748358e-10,
+      "training_objective": 7.116413966504567,
+      "validation_mse": 3.7518934731535176
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 0.01,
+      "iterations": 20,
+      "step_size": 0.6833009251262657,
+      "gradient_norm": 5.877402511889316e-10,
+      "training_objective": 8.795128860897453,
+      "validation_mse": 3.9372307294083293
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 0.03,
+      "iterations": 21,
+      "step_size": 0.6563902031431729,
+      "gradient_norm": 9.354590381951809e-10,
+      "training_objective": 8.797263267944397,
+      "validation_mse": 3.934895197327043
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 0.1,
+      "iterations": 26,
+      "step_size": 0.576872919281436,
+      "gradient_norm": 8.655093534956373e-10,
+      "training_objective": 8.803502450408887,
+      "validation_mse": 3.9291245507602954
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 0.3,
+      "iterations": 40,
+      "step_size": 0.4285437491234444,
+      "gradient_norm": 7.099256964772991e-10,
+      "training_objective": 8.815056077395008,
+      "validation_mse": 3.9224102186434817
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 1.0,
+      "iterations": 86,
+      "step_size": 0.22555624210274372,
+      "gradient_norm": 8.972653718604178e-10,
+      "training_objective": 8.831670850879611,
+      "validation_mse": 3.920998628534002
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 3.0,
+      "iterations": 217,
+      "step_size": 0.09584526088766751,
+      "gradient_norm": 9.426192585251694e-10,
+      "training_objective": 8.844074650940877,
+      "validation_mse": 3.9256688220719753
+    },
+    {
+      "lambda": 0.3,
+      "gamma": 10.0,
+      "iterations": 674,
+      "step_size": 0.03181320908159015,
+      "gradient_norm": 9.849631132258516e-10,
+      "training_objective": 8.851404894024196,
+      "validation_mse": 3.9306437602361104
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 0.01,
+      "iterations": 15,
+      "step_size": 0.46221741434451263,
+      "gradient_norm": 3.6268722805592826e-10,
+      "training_objective": 12.190579982504502,
+      "validation_mse": 4.822897574312381
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 0.03,
+      "iterations": 16,
+      "step_size": 0.44974462644350915,
+      "gradient_norm": 3.3215744815554143e-10,
+      "training_objective": 12.191461993737299,
+      "validation_mse": 4.822473782597522
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 0.1,
+      "iterations": 19,
+      "step_size": 0.41093345287012395,
+      "gradient_norm": 4.0709040791449306e-10,
+      "training_objective": 12.194207043930023,
+      "validation_mse": 4.821360250791912
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 0.3,
+      "iterations": 27,
+      "step_size": 0.32965395105462936,
+      "gradient_norm": 6.111048554304426e-10,
+      "training_objective": 12.200002522021142,
+      "validation_mse": 4.820007068516565
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 1.0,
+      "iterations": 54,
+      "step_size": 0.19479947570950867,
+      "gradient_norm": 8.411917193898717e-10,
+      "training_objective": 12.210138716747007,
+      "validation_mse": 4.820728181579153
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 3.0,
+      "iterations": 130,
+      "step_size": 0.0898191434237577,
+      "gradient_norm": 9.42358162077631e-10,
+      "training_objective": 12.219295230545232,
+      "validation_mse": 4.82452470964784
+    },
+    {
+      "lambda": 1.0,
+      "gamma": 10.0,
+      "iterations": 395,
+      "step_size": 0.03112018599303214,
+      "gradient_norm": 9.835568896791621e-10,
+      "training_objective": 12.225569572969771,
+      "validation_mse": 4.828778978988712
+    }
+  ]
+}

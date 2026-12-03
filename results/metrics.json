@@ -1,0 +1,119 @@
+{
+  "months": [
+    6,
+    12,
+    18
+  ],
+  "lambda_grid": [
+    0.0,
+    0.001,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "shared_gamma_grid": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "independent_gamma": 0.0,
+  "selection_metric": "Mean validation squared error across all 40 subjects and all 3 tasks.",
+  "preprocessing": "Center with training means only; no variance scaling. Intercepts recovered analytically.",
+  "fit_policy": "Fit on 120 training subjects only; no train-plus-validation refit.",
+  "solver": "Gradient descent on W; step 1/L; Frobenius gradient tolerance 1e-9; max 100000 updates.",
+  "models": {
+    "independent": {
+      "W": [
+        [
+          2.2325200806993717,
+          2.4756172818069784,
+          2.067020345161232
+        ],
+        [
+          -1.4699878424401065,
+          -1.4783344822579432,
+          -1.1982586350425977
+        ],
+        [
+          0.9512443094490322,
+          0.7436746400862849,
+          0.9481862072073765
+        ]
+      ],
+      "b": [
+        24.651997677163767,
+        24.058291549468,
+        22.87414148400263
+      ],
+      "lambda": 0.03,
+      "gamma": 0.0,
+      "iterations": 24,
+      "step_size": 0.8594875079138706,
+      "gradient_norm": 4.414096970273673e-10,
+      "training_objective": 6.2764058505339895,
+      "validation_mse": 3.7695571349444696,
+      "test_mse_by_month": [
+        5.4866565219376735,
+        3.226312624418283,
+        3.9974178508463063
+      ],
+      "test_mse_overall": 4.236795665734088
+    },
+    "shared": {
+      "W": [
+        [
+          2.2771303773694394,
+          2.307903708438896,
+          2.190123621123001
+        ],
+        [
+          -1.4386066047576467,
+          -1.4089312876156876,
+          -1.2990430679637885
+        ],
+        [
+          0.9020343774262123,
+          0.8506192103220965,
+          0.8904515687316591
+        ]
+      ],
+      "b": [
+        24.65725103341477,
+        24.042540033014145,
+        22.88463964411924
+      ],
+      "lambda": 0.03,
+      "gamma": 1.0,
+      "iterations": 116,
+      "step_size": 0.24018345929614413,
+      "gradient_norm": 8.35245646168189e-10,
+      "training_objective": 6.3288824744535495,
+      "validation_mse": 3.731063440267579,
+      "test_mse_by_month": [
+        5.644013162230909,
+        3.163629941259628,
+        3.9280012595424254
+      ],
+      "test_mse_overall": 4.245214787677653
+    }
+  },
+  "shared_test_mse_reduction_percent": -0.19871437302619585,
+  "example_subjects": [
+    "S002",
+    "S011",
+    "S015",
+    "S018"
+  ],
+  "example_selection": "First four test subjects in ascending subject-ID order, independent of outcomes.",
+  "limitations": "One synthetic dataset and split; no uncertainty estimate or clinical generalizability.",
+  "versions": {
+    "numpy": "2.2.2",
+    "matplotlib": "3.11.2"
+  }
+}
